@@ -1,3 +1,5 @@
 module github.com/harundarat/go-rabbitmq-producer
 
 go 1.26.2
+
+require github.com/rabbitmq/amqp091-go v1.14.0
